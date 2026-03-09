@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register page </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h1> Register Page</h1>
+    <form action="/register" method="post">
+        Name : <input type="text" name="name" required><br><br>
+        Email : <input type="email" name="email" required><br><br>
+        Password : <input type="password" name="password" required><br><br>
+        <button type="submit">submit</button>
+    </form>
+
+    <a href="{{url_for('login')}}">login</a>
+
+   {% with messages = get_flashed_messages() %}
+      {% for msg in messages %}
+      <p style="color:red;">{{ msg }}</p>
+      {% endfor %}
+    {% endwith %}
+</body>
+</html>
+

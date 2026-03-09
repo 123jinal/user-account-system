@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>add notes </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h1> ADD your note here </h1>
+    <form action="/add" method="post">
+        Title : <input type="text" name="title" required><br><br>
+        Content : <textarea name="content" required></textarea><br><br>
+        <button type="submit">Add note</button>
+    </form>
+</body>
+</html>

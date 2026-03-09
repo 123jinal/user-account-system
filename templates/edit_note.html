@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit note</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h2>Edit Note</h2>
+   <form method="POST">
+    Title: <input type="text" name="title" value="{{ note[2] }}"><br>
+    Content: <textarea name="content">{{ note[3] }}</textarea><br>
+    <button>Update</button>
+</form>
+</body>
+</html>
+

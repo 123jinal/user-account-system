@@ -1,0 +1,22 @@
+
+body {
+    font-family: Arial;
+    margin: 40px;
+    background: #f4f4f4;
+}
+
+h2 { color: darkblue; }
+
+form {
+    background: white;
+    padding: 15px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+button {
+    background: blue;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+}

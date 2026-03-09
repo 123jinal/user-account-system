@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h2>Welcome {{ session['name'] }}</h2>
+
+<a href="{{ url_for('add') }}">Add Note</a>
+<a href="{{ url_for('logout') }}">Logout</a>
+
+<hr>
+
+{% for note in notes %}
+    <h3>{{ note[2] }}</h3>
+    <p>{{ note[3] }}</p>
+    <a href="{{ url_for('edit', id=note[0]) }}">Edit</a>
+    <a href="{{ url_for('delete', id=note[0]) }}">Delete</a>
+    <hr>
+{% endfor %}
+
+</body>
+</html>
